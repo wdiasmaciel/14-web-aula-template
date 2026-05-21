@@ -16,7 +16,7 @@ if (noticia) {
                     <p>${noticia.data}</p>
                     <p class="descricao-da-noticia">${noticia.descricao}</p>
                     <p>${noticia.conteudo}</p>
-                    <p><a href="home.html">Voltar</a></p>
+                    <p><a href="./home.html">Voltar</a></p>
                 `;
 } else {
   container.innerHTML = `<h1>Notícia não encontrada.</h1>`;
